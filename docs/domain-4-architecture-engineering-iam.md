@@ -80,7 +80,7 @@ CISSP fundamentals, sized for AI's **very high rack power density**:
 - **Power:** redundant feeds, UPS, generators, PDUs sized for GPU racks.
 - **Cooling:** high heat loads → hot/cold aisle containment, often **liquid or direct-to-chip cooling**. Monitor temperature and humidity.
 - **Rack security:** locked cabinets, cages, tamper detection, CCTV, access logs, mantraps, visitor escort.
-- **Fire suppression:** detection (smoke/VESDA), **clean-agent gaseous** systems (e.g. FM-200/HFC-227ea, Novec 1230, inert gases) or **pre-action** sprinklers to limit water damage.
+- **Fire suppression:** detection (smoke/VESDA), **clean-agent gaseous** systems (e.g. FM-200/HFC-227ea, the fluoroketone FK-5-1-12 — 3M stopped making its Novec 1230 brand by the end of 2025, though other makers supply the same agent — or inert gases such as IG-541) or **pre-action** sprinklers to limit water damage.
 - Siting, flood and seismic risk, supply-chain security of the hardware.
 
 ---

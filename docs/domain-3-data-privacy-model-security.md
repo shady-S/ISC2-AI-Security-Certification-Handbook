@@ -61,7 +61,7 @@ Core data-protection principles (GDPR Art. 5) to apply to AI: **lawfulness, fair
 ### Global privacy regulations
 | Law | Scope | AI-relevant points |
 |---|---|---|
-| **GDPR** | Personal data of people in the EU | Lawful basis, DPIA (Art. 35), **Art. 22** right not to be subject to solely automated decisions with legal or similarly significant effects, plus meaningful information about the logic involved, **right to erasure (Art. 17)**, breach notification to the regulator within **72 hours**, fines up to **€20M / 4%** |
+| **GDPR** | Personal data of people in the EU | Lawful basis, DPIA (Art. 35), **Art. 22** right not to be subject to solely automated decisions with legal or similarly significant effects, **Art. 13–15** right to meaningful information about the logic involved, **right to erasure (Art. 17)**, breach notification to the regulator within **72 hours**, fines up to **€20M / 4%** |
 | **HIPAA** | PHI held by US covered entities and business associates | Privacy, Security and Breach Notification Rules. **Business Associate Agreement** needed with AI vendors that handle PHI. De-identification by **Safe Harbor** (remove 18 identifiers) or **Expert Determination** |
 | **PCI DSS** (v4.0.x) | Cardholder data | Don't let PAN or sensitive authentication data reach prompts, logs, training data or vector stores. Tokenise. Keep AI out of the cardholder data environment (CDE) where possible |
 | Also | India **DPDP Act 2023**, CCPA/CPRA, sector rules | Consent, notice, purpose, rights |

@@ -67,6 +67,27 @@ Item counts are estimates from the weights. ISC2 does not publish per-domain cou
 
 Corrections are welcome: open an issue or a pull request.
 
+## Exam integrity
+
+This handbook is written **only from public sources**: the published exam outline, and the frameworks and laws it names. It contains **no actual or recalled exam questions**. The practice questions are original.
+
+ISC2 candidates agree to a non-disclosure agreement, and sharing exam content breaches the ISC2 Code of Ethics. **Contributions that include real or remembered exam items will be rejected.** See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Licence
 
-The handbook text is shared for personal study. Framework names and IDs belong to their owners (ISC2, OWASP, MITRE, NIST, ISO/IEC, CSA, the EU). This repository does not include the ISC2 outline PDF. Download it from ISC2.
+[![CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+© 2026 shady-S. This handbook is licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE). You may share and adapt it for any purpose, including commercially, as long as you give appropriate credit, link to the licence, and say whether you made changes.
+
+Suggested attribution:
+> *ISC2 AI Security Certification — Pilot Exam Study Handbook* by shady-S, https://github.com/shady-S/ISC2-AI-Security-Certification-Handbook, licensed under CC BY 4.0.
+
+The licence covers this handbook's own text only. It does **not** cover the third-party material it refers to: framework names, risk IDs and short quoted items belong to their owners (ISC2, OWASP, MITRE, NIST, ISO/IEC, CSA, the EU), and their own terms apply. The ISC2 outline PDF is not included. Download it from ISC2.
+
+## Trademarks and affiliation
+
+ISC2 and CISSP are registered trademarks of ISC2, Inc. MITRE ATLAS is a trademark of The MITRE Corporation. OWASP is a registered trademark of the OWASP Foundation. All other trademarks belong to their owners. This project is **not affiliated with, sponsored by or endorsed by** ISC2 or any of these organisations.
+
+## Disclaimer
+
+Provided "as is", for study purposes. It is not legal advice. Passing the exam is not guaranteed. Check time-sensitive facts against the primary sources linked throughout.

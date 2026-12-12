@@ -120,7 +120,7 @@ Source: [csrc.nist.gov/pubs/ai/100/2/e2025/final](https://csrc.nist.gov/pubs/ai/
 | Date | What applies |
 |---|---|
 | 1 Aug 2024 | Entry into force |
-| 2 Feb 2025 | **Prohibited practices** (Art. 5) and **AI literacy** (Art. 4) |
+| 2 Feb 2025 | **Prohibited practices** (Art. 5) and **AI literacy** (Art. 4). The Omnibus kept the literacy duty but recast it: providers and deployers must take measures to *support* staff AI literacy, with no guaranteed level per person |
 | 2 Aug 2025 | **GPAI model** obligations. Governance (AI Office). Penalties regime |
 | 2 Aug 2026 | Most remaining provisions, including **Art. 50 transparency** obligations |
 | 2 Dec 2026 | *(Omnibus)* **New prohibitions**: non-consensual intimate imagery ("nudifiers") and CSAM. Deadline for Art. 50(2) synthetic-content marking for systems already on the market before 2 Aug 2026 |
@@ -128,7 +128,7 @@ Source: [csrc.nist.gov/pubs/ai/100/2/e2025/final](https://csrc.nist.gov/pubs/ai/
 | **2 Aug 2028** | *(Omnibus, previously 2 Aug 2027)* **High-risk obligations for Annex I** (AI in regulated products) |
 | 2 Aug 2030 | High-risk systems used by public authorities (already on the market) must comply |
 
-**Digital Omnibus on AI:** proposed by the Commission 19 Nov 2025, provisional agreement 7 May 2026, formally adopted mid-2026. It also extends the GDPR legal basis for processing special-category data **for bias detection**, under strict necessity, and adds a simplified regime for SMEs and "small mid-caps".
+**Digital Omnibus on AI:** proposed by the Commission 19 Nov 2025, provisional agreement 7 May 2026, Council final approval 29 June 2026, published in the Official Journal 24 July 2026, in force three days later. It also extends the GDPR legal basis for processing special-category data **for bias detection**, under strict necessity, and adds a simplified regime for SMEs and "small mid-caps".
 
 **Roles:** *provider* (develops or places on the market) · *deployer* (uses under its own authority) · *importer* · *distributor* · *authorised representative*.
 

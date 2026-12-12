@@ -24,6 +24,8 @@ This is the "manager" domain. Expect questions on **which framework or law appli
 
 Plus **GPAI models**: technical documentation, a copyright policy, a public summary of training data. Models with **systemic risk** (presumed above 10²⁵ FLOPs of training compute) must also do model evaluations, adversarial testing, incident reporting and cybersecurity.
 
+**AI literacy (Art. 4):** applies since 2 Feb 2025. After the Omnibus, providers and deployers must take measures to support AI literacy among the people who operate AI on their behalf. It is an obligation of means, not a guaranteed level for each person. It links directly to 2.7.
+
 **Penalties (maximum):** €35M or 7% of global turnover for prohibited practices. €15M or 3% for most other breaches. €7.5M or 1% for supplying incorrect information.
 
 ### AI governance vs traditional IT governance

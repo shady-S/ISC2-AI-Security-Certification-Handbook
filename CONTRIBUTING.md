@@ -4,9 +4,14 @@ Corrections and improvements are welcome. AI security frameworks change often, s
 
 ## How to contribute
 
-1. **Open an issue** describing the error or gap. Name the outline section (e.g. `3.6`) and link to a **primary source**: the framework, standard, law or vendor documentation itself.
-2. Or **open a pull request** with the change. Keep the existing structure: headings follow the outline's numbering.
-3. For time-sensitive facts (editions, dates, counts), say in the PR when you checked the source.
+Pull requests on this repository are **limited to collaborators**, so the author reviews and makes every change. This keeps the content accurate and free of exam material. Please **[open an issue](https://github.com/shady-S/ISC2-AI-Security-Certification-Handbook/issues)** instead, and include:
+
+1. **The outline section** it affects (e.g. `3.6`) and the file, if you know it.
+2. **What's wrong or missing**, and the correct wording if you have it.
+3. **A link to a primary source**: the framework, standard, law or vendor documentation itself.
+4. For time-sensitive facts (editions, dates, counts), **the date you checked** the source.
+
+The author will review the issue and update the handbook. Accepted changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## What will not be accepted
 
@@ -16,4 +21,4 @@ Corrections and improvements are welcome. AI security frameworks change often, s
 
 ## Licence of contributions
 
-By contributing, you agree that your contribution is licensed under the same [CC BY 4.0](LICENSE) licence as the rest of the handbook.
+By suggesting text in an issue, you agree that it can be used in the handbook under the same [CC BY 4.0](LICENSE) licence.

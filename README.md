@@ -71,7 +71,7 @@ Item counts are estimates from the weights. ISC2 does not publish per-domain cou
 - **EU AI Act**: the Digital Omnibus on AI (adopted 2026) moved the high-risk dates to **2 December 2027** (Annex III) and **2 August 2028** (Annex I products), and added new prohibitions that apply from 2 December 2026. Older material will show 2 August 2026 and 2027.
 - **MITRE ATLAS** now has **16 tactics**, including *Lateral Movement*. The technique count changes with each release.
 
-Corrections are welcome: open an issue or a pull request.
+Corrections are welcome: [open an issue](https://github.com/shady-S/ISC2-AI-Security-Certification-Handbook/issues). Pull requests are limited to collaborators. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Exam integrity
 

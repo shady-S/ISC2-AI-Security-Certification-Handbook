@@ -6,6 +6,12 @@ An unofficial study handbook for the **ISC2 Artificial Intelligence Security Pil
 >
 > **Facts checked on 12 December 2026.** Frameworks in this field change often. The [framework quick reference](docs/appendix-a-framework-quick-reference.md) records the edition and date of each one.
 
+## About this handbook
+
+- **Prepared with Claude.** This handbook was written with the help of [Claude](https://www.anthropic.com/claude), Anthropic's AI assistant, working from the ISC2 pilot exam outline. Facts were checked against the primary sources linked throughout. AI-assisted material can still contain mistakes, so check anything you rely on against the source, and please [open an issue](https://github.com/shady-S/ISC2-AI-Security-Certification-Handbook/issues) if you find an error.
+- **Regularly updated.** The author is preparing for the pilot exam and will keep updating the handbook while he studies: corrections, clearer explanations, and new editions of the frameworks it covers. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+- **Public sources only.** Updates come from the published outline and public frameworks. Nothing from the exam itself will be added, before or after the author sits it (see [Exam integrity](#exam-integrity)).
+
 ---
 
 ## The exam at a glance
